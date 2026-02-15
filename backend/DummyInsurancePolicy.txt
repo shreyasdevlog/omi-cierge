@@ -1,0 +1,15 @@
+# CIERGE KNOWLEDGE BASE: HEALTHCARE POLICY v1.0
+
+## COVERAGE RULES
+1. HOSPITALIZATION: Most plans require a minimum of 24 hours of inpatient care for "Major Surgical Procedures" to be fully covered.
+2. DIAGNOSTICS: 
+   - MRIs and CT scans are usually "Co-pay 20%" unless performed in a government-paneled facility.
+   - Preventive blood tests (Vitamin D, B12) are only covered once every 12 months.
+3. PRE-AUTHORIZATION: Any elective surgery must be "Pre-Auth" requested at least 72 hours in advance.
+4. OUT-OF-POCKET MAX: If the total bill exceeds ₹1,00,000, the "Platinum Rider" kicks in to cover room rent upgrades.
+5. PHARMACY: Only generic medicines are 100% reimbursable; branded equivalents have a 30% deduction.
+
+## BUTLER INSTRUCTIONS
+- When a doctor mentions a test, check the "Diagnostics" section.
+- If a surgery is mentioned, immediately warn about "Pre-Authorization."
+- Look for timeline cues like "next week," "tomorrow," or "after 3 days" for calendar scheduling.

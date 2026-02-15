@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+google-genai>=1.49.0
+pydantic
+python-dotenv
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2

@@ -1,0 +1,40 @@
+# React Native / Node
+node_modules/
+.expo/
+dist/
+web-build/
+android/
+ios/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Build outputs
+build/
+bin/
+obj/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# IDEs and Agent metadata
+.vscode/
+.idea/
+.cursor/
+.agent/
+.gemini/
+*.log
+
+# Secrets
+*.pem
+*.key
+*.p12
+*.jks
+credentials.json
+token.json
